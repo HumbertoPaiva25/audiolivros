@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dom Casmurro</title>
+    <link>https://humbertopaiva25.github.io/audiolivros/</link>
+    <atom:link href="https://humbertopaiva25.github.io/audiolivros/dom-casmurro/feed.xml" rel="self" type="application/rss+xml"/>
+    <language>pt-br</language>
+    <description>Dom Casmurro, de Machado de Assis. Audiolivro narrado por voz sintética, a partir de uma obra em domínio público.</description>
+    <itunes:author>Machado de Assis</itunes:author>
+    <itunes:type>serial</itunes:type>
+    <itunes:block>Yes</itunes:block>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:image href="https://humbertopaiva25.github.io/audiolivros/dom-casmurro/capa.jpg"/>
+    <itunes:category text="Arts"><itunes:category text="Books"/></itunes:category>
+    <item>
+      <title>Parte 1 · Capítulo 1 a 11</title>
+      <description>Capítulo 1. Do titulo.; Capítulo 2. Do livro.; Capítulo 3. A denuncia.; Capítulo 4. Um dever amarissimo!; Capítulo 5. O aggregado.; Capítulo 6. Tio Cosme.; Capítulo 7. D. Gloria.; Capítulo 8. É tempo!; Capítulo 9. A opera.; Capítulo 10. Acceito a theoria.; Capítulo 11. A promessa.</description>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-1</guid>
+      <pubDate>Thu, 01 Jan 2026 12:01:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-01.mp3" length="13710084" type="audio/mpeg"/>
+      <itunes:duration>1956</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 2 · Capítulo 12 a 18</title>
+      <description>Capítulo 12. Na varanda.; Capítulo 13. Capitú.; Capítulo 14. A inscripção.; Capítulo 15. Outra voz repentina.; Capítulo 16. O administrador interino.; Capítulo 17. Os vermes.; Capítulo 18. Um plano.</description>
+      <itunes:episode>2</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-2</guid>
+      <pubDate>Thu, 01 Jan 2026 12:02:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-02.mp3" length="12717376" type="audio/mpeg"/>
+      <itunes:duration>1814</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 3 · Capítulo 19 a 30</title>
+      <description>Capítulo 19. Sem falta.; Capítulo 20. Mil padre-nossos e mil ave-marias.; Capítulo 21. Prima Justina.; Capítulo 22. Sensações alheias.; Capítulo 23. Prazo dado.; Capítulo 24. De mãe e de servo.; Capítulo 25. No Passeio Publico.; Capítulo 26. As leis são bellas.; Capítulo 27. Ao portão.; Capítulo 28. Na rua.; Capítulo 29. O imperador.; Capítulo 30. O Santissimo.</description>
+      <itunes:episode>3</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-3</guid>
+      <pubDate>Thu, 01 Jan 2026 12:03:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-03.mp3" length="13688341" type="audio/mpeg"/>
+      <itunes:duration>1954</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 4 · Capítulo 31 a 39</title>
+      <description>Capítulo 31. As curiosidades de Capitú.; Capítulo 32. Olhos de ressaca.; Capítulo 33. O penteado.; Capítulo 34. Sou homem!; Capítulo 35. O protonotario apostolico.; Capítulo 36. Ideia sem pernas e ideia sem braços.; Capítulo 37. A alma é cheia de mysterios.; Capítulo 38. Que susto, meu Deus!; Capítulo 39. A vocação.</description>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-4</guid>
+      <pubDate>Thu, 01 Jan 2026 12:04:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-04.mp3" length="15027839" type="audio/mpeg"/>
+      <itunes:duration>2145</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 5 · Capítulo 40 a 51</title>
+      <description>Capítulo 40. Uma egua.; Capítulo 41. A audiencia secreta.; Capítulo 42. Capitú reflectindo.; Capítulo 43. Você tem medo?; Capítulo 44. O primeiro filho.; Capítulo 45. Abane a cabeça, leitor.; Capítulo 46. As pazes.; Capítulo 47. «A senhora saiu.»; Capítulo 48. Juramento do poço.; Capítulo 49. Uma vela aos sabbados.; Capítulo 50. Um meio termo.; Capítulo 51. Entre luz e fusco.</description>
+      <itunes:episode>5</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-5</guid>
+      <pubDate>Thu, 01 Jan 2026 12:05:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-05.mp3" length="12816042" type="audio/mpeg"/>
+      <itunes:duration>1829</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 6 · Capítulo 52 a 61</title>
+      <description>Capítulo 52. O velho Padua.; Capítulo 53. A caminho!; Capítulo 54. Panegyrico de Santa Monica.; Capítulo 55. Um soneto.; Capítulo 56. Um seminarista.; Capítulo 57. De preparação.; Capítulo 58. O tratado.; Capítulo 59. Convivas de boa memoria.; Capítulo 60. Querido opusculo!; Capítulo 61. A vacca de Homero.</description>
+      <itunes:episode>6</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-6</guid>
+      <pubDate>Thu, 01 Jan 2026 12:06:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-06.mp3" length="14897410" type="audio/mpeg"/>
+      <itunes:duration>2127</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 7 · Capítulo 62 a 71</title>
+      <description>Capítulo 62. Uma ponta de Iago.; Capítulo 63. Metades de um sonho.; Capítulo 64. Uma ideia e um escrupulo.; Capítulo 65. A dissimulação.; Capítulo 66. Intimidade.; Capítulo 67. Um peccado.; Capítulo 68. Adiemos a virtude.; Capítulo 69. A missa.; Capítulo 70. Depois da missa.; Capítulo 71. Visita de Escobar.</description>
+      <itunes:episode>7</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-7</guid>
+      <pubDate>Thu, 01 Jan 2026 12:07:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-07.mp3" length="12994394" type="audio/mpeg"/>
+      <itunes:duration>1855</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 8 · Capítulo 72 a 85</title>
+      <description>Capítulo 72. Uma reforma dramatica.; Capítulo 73. O contra-regra.; Capítulo 74. A presilha.; Capítulo 75. O desespero.; Capítulo 76. Explicação.; Capítulo 77. Prazer das dôres velhas.; Capítulo 78. Segredo por segredo.; Capítulo 79. Vamos ao capitulo.; Capítulo 80. Venhamos ao capitulo.; Capítulo 81. Uma palavra.; Capítulo 82. O canapé.; Capítulo 83. O retrato.; Capítulo 84. Chamado.; Capítulo 85. O defuncto.</description>
+      <itunes:episode>8</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-8</guid>
+      <pubDate>Thu, 01 Jan 2026 12:08:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-08.mp3" length="13204144" type="audio/mpeg"/>
+      <itunes:duration>1885</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 9 · Capítulo 86 a 96</title>
+      <description>Capítulo 86. Amai, rapazes!; Capítulo 87. A sege.; Capítulo 88. Um pretexto honesto.; Capítulo 89. A recusa.; Capítulo 90. A polemica.; Capítulo 91. Achado que consola.; Capítulo 92. O diabo não é tão feio como se pinta.; Capítulo 93. Um amigo por um defuncto.; Capítulo 94. Ideias arithmeticas.; Capítulo 95. O papa.; Capítulo 96. Um substituto.</description>
+      <itunes:episode>9</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-9</guid>
+      <pubDate>Thu, 01 Jan 2026 12:09:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-09.mp3" length="13762084" type="audio/mpeg"/>
+      <itunes:duration>1965</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 10 · Capítulo 97 a 108</title>
+      <description>Capítulo 97. A saida.; Capítulo 98. Cinco annos.; Capítulo 99. O filho é a cara do pae.; Capítulo 100. «Tu serás feliz, Bentinho!»; Capítulo 101. No ceu.; Capítulo 102. De casada.; Capítulo 103. A felicidade tem boa alma.; Capítulo 104. As pyramides.; Capítulo 105. Os braços.; Capítulo 106. Dez libras esterlinas.; Capítulo 107. Ciumes do mar.; Capítulo 108. Um filho.</description>
+      <itunes:episode>10</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-10</guid>
+      <pubDate>Thu, 01 Jan 2026 12:10:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-10.mp3" length="13229159" type="audio/mpeg"/>
+      <itunes:duration>1889</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 11 · Capítulo 109 a 118</title>
+      <description>Capítulo 109. Um filho unico.; Capítulo 110. Rasgos da infancia.; Capítulo 111. Contado depressa.; Capítulo 112. As imitações de Ezequiel.; Capítulo 113. Embargos de terceiro.; Capítulo 114. Em que se explica o explicado.; Capítulo 115. Duvidas sobre duvidas.; Capítulo 116. Filho do homem.; Capítulo 117. Amigos proximos.; Capítulo 118. A mão de Sancha.</description>
+      <itunes:episode>11</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-11</guid>
+      <pubDate>Thu, 01 Jan 2026 12:11:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-11.mp3" length="13166693" type="audio/mpeg"/>
+      <itunes:duration>1880</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 12 · Capítulo 119 a 136</title>
+      <description>Capítulo 119. Não faça isso, querida.; Capítulo 120. Os autos.; Capítulo 121. A catastrophe.; Capítulo 122. O enterro.; Capítulo 123. Olhos de ressaca.; Capítulo 124. O discurso.; Capítulo 125. Uma comparação.; Capítulo 126. Scismando.; Capítulo 127. O barbeiro.; Capítulo 128. Punhado de successos.; Capítulo 129. A D. Sancha.; Capítulo 130. Um dia...; Capítulo 131. Anterior ao anterior.; Capítulo 132. O debuxo e o colorido.; Capítulo 133. Uma ideia.; Capítulo 134. O dia de sabbado.; Capítulo 135. Othello.; Capítulo 136. A chicara de café.</description>
+      <itunes:episode>12</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-12</guid>
+      <pubDate>Thu, 01 Jan 2026 12:12:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-12.mp3" length="13628701" type="audio/mpeg"/>
+      <itunes:duration>1947</itunes:duration>
+    </item>
+    <item>
+      <title>Parte 13 · Capítulo 137 a 148</title>
+      <description>Capítulo 137. Segundo impulso.; Capítulo 138. Capitú que entra.; Capítulo 139. A photographia.; Capítulo 140. Volta da egreja.; Capítulo 141. A solução.; Capítulo 142. Uma santa.; Capítulo 143. O ultimo superlativo.; Capítulo 144. Uma pergunta tardia.; Capítulo 145. O regresso.; Capítulo 146. Não houve lepra.; Capítulo 147. A exposição retrospectiva.; Capítulo 148. E bem, e o resto?</description>
+      <itunes:episode>13</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <guid isPermaLink="false">dom-casmurro-13</guid>
+      <pubDate>Thu, 01 Jan 2026 12:13:00 +0000</pubDate>
+      <enclosure url="https://github.com/HumbertoPaiva25/audiolivros/releases/download/dom-casmurro/dom-casmurro-13.mp3" length="10677527" type="audio/mpeg"/>
+      <itunes:duration>1525</itunes:duration>
+    </item>
+  </channel>
+</rss>
